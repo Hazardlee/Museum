@@ -3,6 +3,7 @@
   src: url("assets/fonts/Roboto/static/Roboto-Regular.ttf");
 }
 
-body {
-    font-family: 'Roboto', sans-serif;
+@font-face {
+  font-family: 'Forum';
+  src: url("assets/fonts/Forum/Forum-Regular.ttf");
 }

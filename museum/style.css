@@ -1,6 +1,6 @@
 @font-face {
-  font-family: 'Forum';
-  src: url("assets/fonts/Forum/Forum-Regular.ttf");
+    font-family: 'Forum';
+    src: url("assets/fonts/Forum/Forum-Regular.ttf");
 }
 
 * {
@@ -8,14 +8,14 @@
 }
 
 .header-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: nowrap;
-  flex-shrink: 0;
-  width: 1440px;
-  height: 150px;
-  margin: 0 auto
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    width: 1440px;
+    height: 150px;
+    margin: 0 auto
 }
 
 .header {
@@ -90,7 +90,7 @@ body {
 Welcome section */
 
 .welcome-container {
-    margin:0 auto 0;
+    margin: 0 auto 0;
     height: 810px;
     width: 1440px;
     position: relative;
@@ -141,7 +141,7 @@ Welcome section */
     line-height: 100%;
     letter-spacing: 2px;
     color: #FFFFFF;
-    margin:0;
+    margin: 0;
     padding-bottom: 75px;
     padding-top: 25px;
 }
@@ -152,7 +152,7 @@ Welcome section */
     border-radius: 10px;
     border: none;
     background-color: #710707;
-    color:#FFFFFF ;
+    color: #FFFFFF;
     font-family: "Roboto";
     font-weight: 300;
     font-size: 22px;
@@ -166,3 +166,46 @@ Welcome section */
     cursor: pointer;
     background-color: #9D8665;
 }
+
+.slider-container {
+    background-color: #030303;
+    height: 120px;
+    width: 600px;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.slider-digits {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 40px;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.slider-carousel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 160px;
+}
+
+.carousel-block {
+    height: 16px;
+    width: 16px;
+}
+
+.gold-b {
+    background-color: #D2B183;
+}
+
+.white-b {
+    background-color: #FFFFFF;
+}
+

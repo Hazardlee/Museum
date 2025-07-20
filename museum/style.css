@@ -206,6 +206,7 @@ Welcome section */
 .carousel-block {
     height: 16px;
     width: 16px;
+    transition: 0.3s;
 }
 
 .carousel-block:hover {
@@ -234,6 +235,7 @@ Welcome section */
     height: 8px;
     border: none;
     background-color: transparent;
+    transition: 0.3s;
 }
 .arrow-left {
     background-image: url(assets/svg/arrow-left.svg);
@@ -245,4 +247,49 @@ Welcome section */
 
 .arrow:hover {
     filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
+}
+
+/* tour section */
+
+.section-tittle {
+    font-family: "Forum";
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 90px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.tour-h2 {
+    color: #9D8665;
+    margin-bottom: 25px;
+}
+
+.tour {
+    height: 1116px;
+    width: 1440px;
+    margin: 75px auto
+}
+
+.red-line {
+    height: 3px;
+    background-color: #710707;
+    margin-bottom: 75px;
+}
+
+.tour-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 75px;
+    column-gap: 60px;
+}
+
+.tour-box {
+    width: 440px;
+    height: 424px;
+}
+
+.tour-royal-img {
+    
 }

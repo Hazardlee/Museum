@@ -316,6 +316,15 @@ Welcome section */
     right: 32%;
     height: 2px;
     background-color: #710707;
+    transition: 0.3s;
+}
+
+.tour-box:hover::after {
+    right: 0;
+}
+
+.tour-box:hover {
+    cursor: pointer;
 }
 
 .tour-p1 {

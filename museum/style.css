@@ -346,3 +346,56 @@ Welcome section */
     margin: 0;
     line-height: 21px;
 }
+
+/* start of explore */
+
+.explore-background {
+    background-color: #030303;
+    height: 865px;
+}
+
+.explore-wrapper {
+    height: 715px; 
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 75px 0
+}
+
+.explore-text-wrapper {
+    font-family: 'Roboto';
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 38.5px;
+    letter-spacing: 0%;
+    width: 720px;
+    color: #FFFFFF;
+    margin: 0px;
+}
+
+.explore-h2 {
+    color: #FFFFFF;
+    margin-bottom: 103px;
+    position: relative;
+}
+
+.explore-h2::after {
+    content: "";
+    position: absolute;
+    bottom: -28px;
+    left: 0;
+    width: 660px; 
+    height: 3px;
+    background-color: #710707;
+}
+
+.explore-p {
+    transform: translateY(5px);
+}
+
+.explore-p2 {
+    transform: translateY(2px);
+}
+
+.p-color {
+    color: #D2B183;
+}

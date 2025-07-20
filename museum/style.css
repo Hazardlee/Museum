@@ -237,6 +237,7 @@ Welcome section */
     background-color: transparent;
     transition: 0.3s;
 }
+
 .arrow-left {
     background-image: url(assets/svg/arrow-left.svg);
 }
@@ -288,8 +289,51 @@ Welcome section */
 .tour-box {
     width: 440px;
     height: 424px;
+    position: relative;
 }
 
-.tour-royal-img {
-    
+.tour-img {
+    width: 440px;
+    height: 285px;
+    margin-bottom: 21px;
+}
+
+.tour-h3 {
+    font-family: "Forum";
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 35px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin: 0 0 22px 0;
+}
+
+.tour-box::after {
+    content: "";
+    position: absolute;
+    bottom: 67px;
+    left: 0;
+    right: 32%;
+    height: 2px;
+    background-color: #710707;
+}
+
+.tour-p1 {
+    font-family: "Roboto";
+    font-weight: 200;
+    font-size: 22px;
+    letter-spacing: 0%;
+    color: #000000;
+    line-height: 26px;
+    margin: 0 0 10px 0;
+}
+
+.tour-p2 {
+    font-family: "Roboto";
+    font-weight: 200;
+    font-size: 18px;
+    letter-spacing: 0%;
+    color: #000000;
+    margin: 0;
+    line-height: 21px;
 }

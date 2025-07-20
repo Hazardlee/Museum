@@ -1,16 +1,6 @@
 @font-face {
-  font-family: 'Roboto';
-  src: url("assets/fonts/Roboto/static/Roboto-Regular.ttf");
-}
-
-@font-face {
   font-family: 'Forum';
   src: url("assets/fonts/Forum/Forum-Regular.ttf");
-}
-
-@font-face {
-  font-family: 'Roboto';
-  src: url("assets/fonts/Roboto/static/Roboto-ExtraLight.ttf");
 }
 
 * {
@@ -21,6 +11,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
   width: 1440px;
   height: 150px;
   margin: 0 auto
@@ -46,12 +38,12 @@
     height: 26px;
     width: 49px;
     margin-bottom: 7px;
+    background-repeat: no-repeat;
 }
 
 .header-nav {
     height: 26px;
     width: 775px;
-    margin: 62px 0 62px;
 }
 
 .nav-list {
@@ -82,8 +74,95 @@ li {
     font-family: "Forum", serif;
     font-weight: 400;
     font-size: 28px;
-    line-height: 100%;
+    line-height: 31px;
     letter-spacing: 5px;
     text-transform: uppercase;
     color: #FFFFFF;
+    height: 31px;
+}
+
+body {
+    margin: 0
+}
+
+/* ENd of header style */
+/* start of main
+Welcome section */
+
+.welcome-container {
+    margin:0 auto 0;
+    height: 810px;
+    width: 1440px;
+    position: relative;
+}
+
+.welcome-color {
+    background-color: #030303;
+    height: 810px;
+}
+
+.welcome-img {
+    width: 1000;
+    height: 750;
+}
+
+.welcome-img-wrapper {
+    width: 1000px;
+    height: 100%;
+    position: absolute;
+    left: 440px;
+}
+
+.welcome-text-wrapper {
+    width: 598px;
+    height: 388px;
+    position: absolute;
+    top: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.h1-text {
+    font-family: "Forum";
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 90px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.h2-welcome-text {
+    font-family: "Roboto";
+    font-weight: 300;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    margin:0;
+    padding-bottom: 75px;
+    padding-top: 25px;
+}
+
+.welcome-button {
+    width: 360px;
+    height: 75px;
+    border-radius: 10px;
+    border: none;
+    background-color: #710707;
+    color:#FFFFFF ;
+    font-family: "Roboto";
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.welcome-button:hover {
+    cursor: pointer;
+    background-color: #9D8665;
 }

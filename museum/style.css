@@ -175,25 +175,32 @@ Welcome section */
     bottom: 0px;
     right: 0px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
+}
+
+.slider-digits-box {
+    margin-left: 69px;
+    margin-right: 0;
+    transform: translateX(4.5px) translateY(1px)
 }
 
 .slider-digits {
     font-family: "Roboto";
     font-weight: 400;
-    font-size: 22px;
+    font-size: 23px;
     line-height: 40px;
     letter-spacing: 0px;
     text-transform: uppercase;
     color: #FFFFFF;
+    word-spacing: 5px;
 }
 
 .slider-carousel {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 160px;
+    width: 180px;
 }
 
 .carousel-block {
@@ -209,3 +216,25 @@ Welcome section */
     background-color: #FFFFFF;
 }
 
+.arrows-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8px;
+    width: 80px;
+    margin-right: 75px;
+}
+
+.arrow {
+    width: 30px;
+    height: 8px;
+    border: none;
+    background-color: transparent;
+}
+.arrow-left {
+    background-image: url(assets/svg/arrow-left.svg);
+}
+
+.arrow-right {
+    background-image: url(assets/svg/arrow-right.svg);
+}

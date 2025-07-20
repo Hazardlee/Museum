@@ -208,6 +208,10 @@ Welcome section */
     width: 16px;
 }
 
+.carousel-block:hover {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
+}
+
 .gold-b {
     background-color: #D2B183;
 }
@@ -237,4 +241,8 @@ Welcome section */
 
 .arrow-right {
     background-image: url(assets/svg/arrow-right.svg);
+}
+
+.arrow:hover {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
 }

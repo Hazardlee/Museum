@@ -7,3 +7,83 @@
   font-family: 'Forum';
   src: url("assets/fonts/Forum/Forum-Regular.ttf");
 }
+
+@font-face {
+  font-family: 'Roboto';
+  src: url("assets/fonts/Roboto/static/Roboto-ExtraLight.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1440px;
+  height: 150px;
+  margin: 0 auto
+}
+
+.header {
+    background-color: #030303;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.header-logo {
+    width: 199px;
+    height: 33px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-logo-img {
+    background-image: url(assets/svg/Vector.svg);
+    height: 26px;
+    width: 49px;
+    margin-bottom: 7px;
+}
+
+.header-nav {
+    height: 26px;
+    width: 775px;
+    margin: 62px 0 62px;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 55px;
+    letter-spacing: 2px;
+    padding-left: 0;
+    margin: 0;
+    line-height: 26px;
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    font-weight: 200;
+    color: #FFFFFF;
+    height: 26px;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.logo-text {
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}

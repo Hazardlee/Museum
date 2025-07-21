@@ -352,13 +352,15 @@ Welcome section */
 .explore-background {
     background-color: #030303;
     height: 865px;
+    display: flex;
+    align-items: center;
 }
 
 .explore-wrapper {
     height: 715px; 
     max-width: 1440px;
     margin: 0 auto;
-    padding: 75px 0
+    display: flex;
 }
 
 .explore-text-wrapper {
@@ -398,4 +400,36 @@ Welcome section */
 
 .p-color {
     color: #D2B183;
+}
+
+.explore-img {
+    max-width: 720px;
+    max-height: 715px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.explore-img-wrapper {
+    width: 720px;
+    height: 715px;
+    position: relative;
+}
+
+.explore-text-container {
+        display: block;
+}
+
+.explore-dark-pic {
+    position: absolute;
+    left: 0;
+    bottom: 0
+}
+
+.explore-slider {
+    position: absolute;
+    bottom: 0;
+    left: 420px;
+    z-index: 4;
 }

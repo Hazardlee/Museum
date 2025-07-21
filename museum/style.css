@@ -544,3 +544,39 @@ start of video sec*/
     top: 216px;
     left: 609px
 }
+
+.video-choice {
+    margin-top: 40px;
+    height: 364px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+}
+
+.youtube-icon-1 {
+    background-image: url(assets/svg/youtube_icon.svg);
+    position: absolute;
+    top:102px;
+    left: 685px;
+    height: 48px;
+    width: 68px;
+}
+
+.youtube-icon-2 {
+    background-image: url(assets/svg/youtube_icon.svg);
+    position: absolute;
+    top:102px;
+    right: 193px;
+    height: 48px;
+    width: 68px;
+}
+
+.video-slider-pag {
+    background-image: url(assets/svg/video_slider_pagination.svg);
+    position: absolute;
+    width: 200px;
+    height: 12px;
+    bottom: 59px;
+    left: 620px
+}

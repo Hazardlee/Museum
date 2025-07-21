@@ -438,8 +438,8 @@ Welcome section */
 start of video sec*/
 
 .video-background-color {
-     margin: 75px auto;
-     width: 1440px;
+    margin: 75px auto;
+    width: 1440px;
     height: 1246px;
 }
 
@@ -557,7 +557,7 @@ start of video sec*/
 .youtube-icon-1 {
     background-image: url(assets/svg/youtube_icon.svg);
     position: absolute;
-    top:102px;
+    top: 102px;
     left: 685px;
     height: 48px;
     width: 68px;
@@ -566,7 +566,7 @@ start of video sec*/
 .youtube-icon-2 {
     background-image: url(assets/svg/youtube_icon.svg);
     position: absolute;
-    top:102px;
+    top: 102px;
     right: 193px;
     height: 48px;
     width: 68px;
@@ -579,4 +579,51 @@ start of video sec*/
     height: 12px;
     bottom: 59px;
     left: 620px
+}
+
+/* 
+art gallery */
+
+.art-background {
+    background-color: #030303;
+}
+
+
+.art-h2 {
+    color: #FFFFFF;
+}
+
+.art-h2-box {
+    height: 290px;
+    width: 1440px;
+    margin: 0 auto 0;
+    padding-top: 75px;
+}
+
+.art-img-box {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 1440px;
+    margin: 0 auto;
+    row-gap: 36px;
+}
+
+.art-img-wrapper {
+    height: 1910px;
+    width: 456px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px
+}
+
+.art-img-wrapper2 {
+    height: 1910px;
+    width: 456px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: -50px;
+    gap: 24px
 }

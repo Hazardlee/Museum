@@ -22,12 +22,12 @@
             </div>
             <nav class="header-nav">
                 <ul class="nav-list">
-                    <li>Visiting</li>
-                    <li>Explore</li>
-                    <li>Video</li>
-                    <li>Gallery</li>
-                    <li>Tickets</li>
-                    <li>Contacts</li>
+                    <li><a href="#visiting">Visiting</a></li>
+                    <li><a href="#explore">Explore</a></li>
+                    <li><a href="#video">Video</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
                 </ul>
             </nav>
         </div>
@@ -63,7 +63,7 @@
                 </div>
             </section>
         </div>
-        <section class="tour">
+        <section class="visiting" id="visiting">
             <h2 class="section-tittle tour-h2">Virtual tour</h2>
             <div class="red-line"></div>
             <div class="tour-wrapper">
@@ -105,7 +105,7 @@
                 </div>
             </div>
         </section>
-        <section>
+        <section id="explore">
             <div class="explore-background">
                 <div class="explore-wrapper">
                     <div class="explore-text-container">
@@ -128,7 +128,7 @@
                 </div>
             </div>
         </section>
-        <section class="video-background-color">
+        <section class="video-background-color" id="video">
             <div class="video-h2-container">
                 <div class="video-h2-wrapper">
                     <h2 class="section-tittle video-h2">Video journey</h2>
@@ -158,7 +158,7 @@
                 <div class="video-slider-pag"></div>
             </div>
         </section>
-        <section class="art-background">
+        <section class="art-background" id="gallery">
             <div class="container">
                 <div class="art-h2-box">
                     <h2 class="section-tittle art-h2">Art Gallery</h2>
@@ -185,7 +185,7 @@
                 </div>
             </div>
         </section>
-        <section class="container">
+        <section class="container" id="tickets">
             <div class="tickets-container ">
                 <h2 class="section-tittle tickets-h2">BUY TICKETS</h2>
                 <div class="tickets-wrapper">
@@ -212,15 +212,19 @@
                             <h4 class="ticket-h4 amount-h4">Amount</h4>
                             <div class="amount-text">Basic 18+</div>
                             <div class="amount-buttons-box">
-                                <button type="button" onclick="this.nextElementSibling.stepDown()" class="amount-minus">-</button>
+                                <button type="button" onclick="this.nextElementSibling.stepDown()"
+                                    class="amount-minus">-</button>
                                 <input type="number" min="0" max="20" value="1" readonly class="number">
-                                <button type="button" onclick="this.previousElementSibling.stepUp()" class="amount-plus">+</button>
+                                <button type="button" onclick="this.previousElementSibling.stepUp()"
+                                    class="amount-plus">+</button>
                             </div>
                             <div class="amount-text">Senior 65+</div>
                             <div class="amount-buttons-box">
-                                <button type="button" onclick="this.nextElementSibling.stepDown()" class="amount-minus">-</button>
+                                <button type="button" onclick="this.nextElementSibling.stepDown()"
+                                    class="amount-minus">-</button>
                                 <input type="number" min="0" max="20" value="1" readonly class="number">
-                                <button type="button" onclick="this.previousElementSibling.stepUp()" class="amount-plus">+</button>
+                                <button type="button" onclick="this.previousElementSibling.stepUp()"
+                                    class="amount-plus">+</button>
                             </div>
                             <h4 class="ticket-h4 amount-h4 amount-h4-total">Total €220</h4>
                         </div>
@@ -230,7 +234,7 @@
             </div>
         </section>
         <div class="parallax"></div>
-        <section class="contacts">
+        <section class="contacts" id="contacts">
             <div class="contacts-h2-box">
                 <h2 class="section-tittle contacts-h2">Contacts</h2>
             </div>
@@ -238,14 +242,34 @@
                 <div class="contacts-info">
                     <h4 class="contacts-h4">Palais Royal<br> Musee du Louvre</h4>
                     <p class="contacts-p">address: 75001 Paris, France</p>
-                    <p class="contacts-p"><a href="tel:+33(0) 1 40 20 50 50">phone: +33(0) 1 40 20 50 50</a></p>
+                    <p class="contacts-p"><a href="tel:+77001234567">phone: +33(0) 1 40 20 50 50</a></p>
                     <p class="contacts-p"><a href="mailto:info@louvre.fr">mail: info@louvre.fr</a></p>
                 </div>
                 <img src="assets/img/map.png" alt="map">
             </div>
         </section>
     </main>
-    <footer></footer>
+    <footer class="footer-color">
+        <div class="footer-container">
+            <div class="footer-logo-nav-box">
+                <div class="footer-logo">
+                    <div class="footer-logo-img"></div>
+                    <span class="logo-text">louvre</span>
+                </div>
+                <nav class="footer-nav-container">
+                    <ul class="footer-nav-list">
+                        <li><a href="#visiting">Visiting</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#explore">Explore</a></li>
+                        <li><a href="#tickets">Tickets</a></li>
+                        <li><a href="#video">Video</a></li>
+                        <li><a href="#contacts">Contacts</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="social-img"></div>
+        </div>
+    </footer>
 </body>
 
 </html>

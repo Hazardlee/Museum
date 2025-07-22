@@ -18,7 +18,7 @@
         <div class="header-container">
             <div class="header-logo">
                 <div class="header-logo-img"></div>
-                <span class="logo-text">louvre</span>
+                <span class="logo-text logo-nav">louvre</span>
             </div>
             <nav class="header-nav">
                 <ul class="nav-list">
@@ -185,7 +185,42 @@
                 </div>
             </div>
         </section>
-        <section></section>
+        <section class="container">
+            <div class="tickets-container ">
+                <h2 class="section-tittle tickets-h2">BUY TICKETS</h2>
+                <div class="tickets-wrapper">
+                    <img src="assets/img/tickets_main.jpg" alt="tickets_main" class="img-main">
+                    <div class="tickets-menu-wrapper">
+                        <div class="ticket-type-box">
+                            <h4 class="ticket-h4">Ticket Type</h4>
+                            <div class="button-wrapper">
+                                <label class="ticket-type-button">Permanent exhibition
+                                    <input type="radio" checked="checked" name="radio">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="ticket-type-button">Temporary exhibition
+                                    <input type="radio" checked="checked" name="radio">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="ticket-type-button">Combined Admission
+                                    <input type="radio" checked="checked" name="radio">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="amount-wrapper">
+                            <h4 class="ticket-h4 amount-h4">Amount</h4>
+                            <div class="amount-text">Basic 18+</div>
+                            <div class="amount-buttons-box">
+                                <button type="button" onclick="this.nextElementSibling.stepDown()" class="amount-minus">-</button>
+                                <input type="number" min="0" max="20" value="1" readonly class="number">
+                                <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
     <footer></footer>
 </body>

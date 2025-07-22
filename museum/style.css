@@ -81,6 +81,10 @@ li {
     height: 31px;
 }
 
+.logo-nav {
+    transform: translateY(3px);
+}
+
 body {
     margin: 0
 }
@@ -614,7 +618,6 @@ art gallery */
     width: 456px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     gap: 24px
 }
 
@@ -626,4 +629,163 @@ art gallery */
     justify-content: space-between;
     margin-top: -50px;
     gap: 24px
+}
+
+/* start tickets */
+
+.tickets-container {
+    width: 1440px;
+    height: 743px;
+    margin: 75px auto;
+}
+
+.tickets-h2 {
+    color: #9D8665;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.tickets-h2::after {
+    content: "";
+    position: absolute;
+    bottom: -27px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: #710707;
+}
+
+.tickets-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tickets-menu-wrapper {
+    width: 660px;
+    height: 550px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ticket-type-box {
+    width: 270px;
+    height: 211px;
+}
+
+.ticket-h4 {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-top: 5px;
+    margin-bottom: 55px;
+}
+
+.ticket-type-button {
+    display: block;
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 3px;
+    cursor: pointer;
+    font-family: "Roboto";
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+.ticket-type-button input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkmark {
+    position: absolute;
+    top: 1px;
+    left: -1px;
+    height: 19px;
+    width: 19px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+
+.ticket-type-button:hover input~.checkmark {
+    background-color: #ccc;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.ticket-type-button input:checked~.checkmark:after {
+    display: block;
+}
+
+.ticket-type-button .checkmark:after {
+    top: 3px;
+    left: 3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: black;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 128px;
+}
+
+.img-main {
+    margin-top: 3px;
+}
+
+.amount-wrapper {
+    width: 150px;
+    height: 341px;
+}
+
+.amount-h4 {
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+.amount-buttons-box {
+    border: 3px solid #000000;
+}
+
+.amount-minus {
+    border: none;
+    background-color: #FFFFFF;
+    font-size: 32px;
+}
+
+.amount-result {
+    border: none;
+}
+
+.number {
+    all: unset;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    color: #000000;
+    font-size: 22px;
+    border: none;
+}
+
+.amount-text {
+    font-family: "Roboto";
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 100%;
+    color: #000000;
+    letter-spacing: 0;
 }

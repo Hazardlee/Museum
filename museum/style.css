@@ -853,6 +853,7 @@ art gallery */
 .buy-button:hover {
     cursor: pointer;
     background-color: #9D8665;
+    color: #000000;
 }
 
 .parallax {

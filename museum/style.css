@@ -992,13 +992,73 @@ a:hover {
     list-style: none;
 }
 
-.social-img {
-    background-image: url(assets/svg/Social.svg);
+.social-container {
+    display: flex;
+    justify-content: space-between;
     width: 340px;
     height: 48px;
     position: absolute;
-    right: 0;
-    bottom: 55px;
+    right: 1px;
+    bottom: 56px;
+}
+
+.social-container-img {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon {
+    height: 24px;
+    width: 24px;
+    display: inline-block;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: contain;
+    transition: 0.3s;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    opacity: 1;
+    border-radius: 50px;
+    border: 1px solid #666666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.icon-circle:hover {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
+}
+
+.icon:hover {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
+}
+
+.youtube-footer {
+    background-image: url(assets/svg/youtube_icon_footer.svg);
+}
+
+.insta-img {
+    background-image: url(assets/svg/insta_icon.svg);
+}
+
+.facebook-img {
+    background-image: url(assets/svg/facebook_icon.svg);
+}
+
+.twitter-img {
+    background-image: url(assets/svg/twitter_icon.svg);
+    margin-top: 6px;
+}
+
+.pinterest-img {
+    background-image: url(assets/svg/pinterest_icon.svg);
 }
 
 html {
@@ -1031,3 +1091,13 @@ html {
     width: 100%;
     bottom: 123px;
 }
+
+li {
+    text-decoration: none;
+}
+
+ul.social-container {
+    margin:0;
+    padding:0;
+}
+

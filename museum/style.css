@@ -759,13 +759,31 @@ art gallery */
 }
 
 .amount-buttons-box {
-    border: 3px solid #000000;
+    border: 2px solid #000000;
+    position: relative;
+    width: 150px;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 13px;
 }
 
 .amount-minus {
     border: none;
-    background-color: #FFFFFF;
-    font-size: 32px;
+    background-color: transparent;
+    font-size: 35px;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    color: #000000;
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+}
+
+.amount-plus {
+    border: none;
+    background-color: transparent;
+    font-size: 35px;
+    padding-left: 4px;
 }
 
 .amount-result {
@@ -774,11 +792,12 @@ art gallery */
 
 .number {
     all: unset;
-    text-align: center;
     font-family: "Roboto", sans-serif;
     color: #000000;
     font-size: 22px;
     border: none;
+    text-align: center;
+    padding-left: 10px;
 }
 
 .amount-text {
@@ -788,4 +807,21 @@ art gallery */
     line-height: 100%;
     color: #000000;
     letter-spacing: 0;
+    margin-bottom: 19px;
+}
+
+.amount-minus,
+.amount-plus {
+    width: 30px;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.amount-h4-total {
+    margin-top: 55px;
+    letter-spacing: 1.65px;
+    white-space: nowrap;
 }

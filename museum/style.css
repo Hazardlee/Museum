@@ -1220,10 +1220,12 @@ body {
         transform: rotate(45deg) translate(0, 50%);
     }
 
-
-
     .nav-open {
         display: flex
+    }
+
+    .welcome-text-wrapper-open {
+        display: none !important;
     }
 
     .welcome-color {

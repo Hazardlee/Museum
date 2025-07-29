@@ -13,7 +13,8 @@
     align-items: center;
     flex-wrap: nowrap;
     flex-shrink: 0;
-    width: 1440px;
+    width: 100%;
+    max-width: 1440px;
     height: 150px;
     margin: 0 auto
 }
@@ -43,7 +44,9 @@
 
 .header-nav {
     height: 26px;
-    width: 775px;
+    max-width: 775px;
+    width: 100%;
+    margin-left: auto;
 }
 
 .nav-list {
@@ -1115,6 +1118,106 @@ body {
     .header {
         max-height: 130px;
         width: 100%;
+    }
+
+    .nav-list {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.1em;
+        letter-spacing: 2px;
+        padding-left: 0;
+        margin: 0;
+        line-height: 26px;
+        font-family: "Roboto", sans-serif;
+        font-size: 20px;
+        font-weight: 200;
+        color: #FFFFFF;
+        height: 26px;
+        max-width: 16%;
+    }
+
+    .mini-arrow {
+        display: inline-block;
+        background-image: url(assets/svg/mini-arrow.svg);
+        width: 12px;
+        height: 12px;
+        background-repeat: no-repeat;
+    }
+
+.nav-list li {
+    width: 100%;
+}
+
+    .nav-list a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+    .header-nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        position: absolute;
+        height: 20px;
+        max-width: 775px;
+        width: 100%;
+        letter-spacing: 2px;
+        top: 16.3%;
+        left: 5.2%;
+        z-index: 50;
+    }
+
+    .burger {
+        display: none;
+        position: relative;
+        z-index: 5;
+        align-items: center;
+        justify-content: flex-end;
+        width: 32px;
+        height: 18px;
+    }
+
+    .burger span {
+        height: 2px;
+        width: 100%;
+        transform: scale(1);
+        background-color: #FFFFFF;
+    }
+
+    .burger::before,
+    .burger::after {
+        content: "";
+        position: absolute;
+        height: 2px;
+        width: 100%;
+        background-color: #FFFFFF;
+        transition: all 0.3s ease 0s;
+    }
+
+    .burger::before {
+        top: 0;
+    }
+
+    .burger::after {
+        bottom: 0;
+    }
+
+    .burger.open span {
+        transform: scale(0);
+    }
+
+    .burger.open::before {
+        top: 50%;
+        transform: rotate(-45deg) translate(0, -50%);
+    }
+
+    .burger.open::after {
+        bottom: 50%;
+        transform: rotate(45deg) translate(0, 50%);
     }
 
     .welcome-color {

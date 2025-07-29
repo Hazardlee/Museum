@@ -1121,7 +1121,7 @@ body {
     }
 
     .nav-list {
-        display: flex;
+        display: none;
         justify-content: flex-start;
         flex-direction: column;
         align-items: flex-start;
@@ -1172,7 +1172,7 @@ body {
     }
 
     .burger {
-        display: none;
+        display: flex;
         position: relative;
         z-index: 5;
         align-items: center;
@@ -1218,6 +1218,12 @@ body {
     .burger.open::after {
         bottom: 50%;
         transform: rotate(45deg) translate(0, 50%);
+    }
+
+
+
+    .nav-open {
+        display: flex
     }
 
     .welcome-color {

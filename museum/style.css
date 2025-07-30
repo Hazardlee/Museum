@@ -281,7 +281,7 @@ Welcome section */
 
 .visiting {
     height: 1116px;
-    width: 1440px;
+    max-width: 1440px;
     margin: 75px auto
 }
 
@@ -299,14 +299,14 @@ Welcome section */
 }
 
 .tour-box {
-    width: 440px;
-    height: 424px;
+    width: calc(33.3% - 40px);
+    height: auto;
     position: relative;
 }
 
 .tour-img {
-    width: 440px;
-    height: 285px;
+    max-width: 100%;
+    height: auto;
     margin-bottom: 21px;
 }
 
@@ -323,7 +323,7 @@ Welcome section */
 .tour-box::after {
     content: "";
     position: absolute;
-    bottom: 67px;
+    bottom: 15.5%;
     left: 0;
     right: 32%;
     height: 2px;
@@ -1321,4 +1321,82 @@ body {
         align-items: center;
         max-width: 180px;
     }
+
+    /* tour sec */
+
+    .section-tittle {
+        font-size: 50px;
+        line-height: 75px;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+    }
+
+    .tour-h2 {
+        margin-bottom: 20px;
+    }
+
+    .red-line {
+        margin-bottom: 60px;
+    }
+
+    .visiting {
+        height: 100%;
+        max-height: 1313px;
+        max-width: 984px;
+        margin: 60px auto;
+        width: 100%
+    }
+
+    .tour-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 60px;
+        column-gap: 108px;
+        padding: 0 108px;
+    }
+
+    .tour-img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 21px;
+    }
+
+    .tour-box {
+        width: calc(50% - 162px);
+        height: auto;
+        position: relative;
+        flex-grow: 1;
+    }
+
+    .tour-box::after {
+        content: "";
+        position: absolute;
+        bottom: 18%;
+        left: 0;
+        right: 54%;
+        height: 2px;
+    }
+
+    .tour-h3 { 
+        font-size: 28px;
+        line-height: 35px;
+        letter-spacing: 3px;
+        margin: 0 0 22px 0;
+    }
+
+    .tour-p1 {
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0.04em;
+        margin: 0 0 10px 0;
+    }
+
+    .tour-p2 {
+        font-size: 16px;
+        letter-spacing: 0%;
+        color: #000000;
+        margin: 0;
+        line-height: 21px;
+    }
+
 }

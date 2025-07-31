@@ -1377,7 +1377,7 @@ body {
         height: 2px;
     }
 
-    .tour-h3 { 
+    .tour-h3 {
         font-size: 28px;
         line-height: 35px;
         letter-spacing: 3px;
@@ -1398,5 +1398,105 @@ body {
         margin: 0;
         line-height: 21px;
     }
+
+    /* end of tour */
+    /* start of explore */
+
+    .explore-background {
+        background-color: #030303;
+        max-height: 1149px;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+
+    .explore-wrapper {
+        max-height: 1029px;
+        height: 100%;
+        max-width: 1440px;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .explore-img-wrapper {
+        max-width: 720px;
+        width: 100%;
+        max-height: 715px;
+        position: relative;
+    }
+
+    .explore-img {
+        max-width: 720px;
+        width: 100%;
+        max-height: 715px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 2;
+    }
+
+    .explore-dark-pic {
+        height: auto;
+        width: 100%;
+        position: absolute;
+        left: 0;
+        bottom: 0
+    }
+
+    .explore-slider {
+        position: absolute;
+        bottom: 0;
+        left: 420px;
+        z-index: 4;
+    }
+
+    .explore-text-container {
+        margin-bottom: 2.4em;
+    }
+
+    .explore-text-wrapper {
+        font-size: 20px;
+        line-height: 38.5px;
+        max-width: 984px;
+        width: 100%;
+        margin: 0px;
+    }
+
+    .explore-text-wrapper br {
+        display: none;
+    }
+
+    .explore-text-wrapper p {
+        margin: 0
+    }
+
+    .explore-h2 {
+        margin-bottom: 1.65em;
+    }
+
+    .explore-p {
+        display: none;
+    }
+
+    .explore-p2 {
+        line-height: 35px;
+        transform: none;
+    }
+
+    .explore-img {
+        max-width: 440px;
+        max-height: 715px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 2;
+    }
+
 
 }

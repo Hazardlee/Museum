@@ -451,13 +451,15 @@ start of video sec*/
 
 .video-background-color {
     margin: 75px auto;
-    width: 1440px;
-    height: 1246px;
+    max-width: 1440px;
+    width: 100%;
+    max-height: 1246px;
 }
 
 .video-container {
-    width: 1440px;
-    height: 1246px;
+    max-width: 1440px;
+    width: 100%;
+    max-height: 1246px;
 }
 
 .video-h2-container {
@@ -496,7 +498,7 @@ start of video sec*/
 }
 
 .video-player-container {
-    height: 735px;
+    height: auto;
     display: flex;
     flex-direction: column;
     position: relative;
@@ -549,12 +551,16 @@ start of video sec*/
 
 .big-play-button {
     background-image: url(assets/svg/big_play_button.svg);
-    width: 220px;
-    height: 220px;
+    display: block;
+    max-width: 220px;
+    width: 100%;
+    max-height: 220px;
+    height: 100%;
     background-repeat: no-repeat;
     position: absolute;
-    top: 216px;
-    left: 609px
+    top: 29.2%;
+    left: 42.5%;
+    background-size: contain;
 }
 
 .video-choice {
@@ -566,11 +572,21 @@ start of video sec*/
     position: relative;
 }
 
+.video-choice-img {
+    height: auto;
+    width: 100%
+}
+
+.video-choice-box {
+    position: relative;
+    width: calc(33.3% - 28px);
+}
+
 .youtube-icon-1 {
     background-image: url(assets/svg/youtube_icon.svg);
     position: absolute;
-    top: 102px;
-    left: 685px;
+    top: 40%;
+    left: 43%;
     height: 48px;
     width: 68px;
 }
@@ -578,8 +594,8 @@ start of video sec*/
 .youtube-icon-2 {
     background-image: url(assets/svg/youtube_icon.svg);
     position: absolute;
-    top: 102px;
-    right: 193px;
+    top: 40%;
+    right: 42%;
     height: 48px;
     width: 68px;
 }
@@ -589,8 +605,8 @@ start of video sec*/
     position: absolute;
     width: 200px;
     height: 12px;
-    bottom: 59px;
-    left: 620px
+    bottom: -18%;
+    left: 35%
 }
 
 /* 
@@ -1496,6 +1512,95 @@ body {
         bottom: 0;
         left: 0;
         z-index: 2;
+    }
+
+    /* video start */
+
+    .video-p-wrapper {
+        display: none;
+    }
+
+    .video-background-color {
+        margin: 60px auto;
+        max-width: 984px;
+        width: 100%;
+        height: auto;
+    }
+
+    .video-h2-container {
+        height: auto;
+        margin-bottom: 2em;
+    }
+
+    .big-play-button {
+        width: 152px;
+        height: 152px;
+        background-size: contain;
+
+    }
+
+    .video-player-buttons {
+        height: 60px;
+        padding: 0 10px;
+    }
+
+    .video-length {
+        background-image: url(assets/svg/video_length.svg);
+        width: 564px;
+        height: 13px;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    .volume {
+        width: 26px;
+        height: 20px;
+        background-size: contain;
+    }
+
+    .volume-slider {
+
+        width: 143px;
+        height: 12px;
+        background-size: contain;
+    }
+
+    .video-box {
+        width: 26px;
+        height: 26px;
+        background-size: contain;
+        margin-right: 30px;
+    }
+
+
+    .youtube-icon-1 {
+        top: 34.2%;
+        left: 38.4%;
+        height: 48px;
+        width: 68px;
+    }
+
+    .youtube-icon-2 {
+        top: 34.2%;
+        right: 39%;
+        height: 48px;
+        width: 68px;
+    }
+
+    .video-slider-pag {
+        width: 200px;
+        height: 12px;
+        bottom: -27%;
+        left: 15.8%
+    }
+
+    .video-container {
+        height: auto;
+    }
+
+    .video-choice {
+        height: auto;
+        margin-bottom: 107px;
     }
 
 

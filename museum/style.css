@@ -371,8 +371,10 @@ Welcome section */
 .explore-wrapper {
     height: 715px;
     max-width: 1440px;
+    width: 100%;
     margin: 0 auto;
     display: flex;
+    justify-content: space-between;
 }
 
 .explore-text-wrapper {
@@ -381,7 +383,8 @@ Welcome section */
     font-size: 22px;
     line-height: 38.5px;
     letter-spacing: 0%;
-    width: 720px;
+    max-width: 720px;
+    width: 100%;
     color: #FFFFFF;
     margin: 0px;
 }
@@ -397,7 +400,7 @@ Welcome section */
     position: absolute;
     bottom: -28px;
     left: 0;
-    width: 660px;
+    right: 8%;
     height: 3px;
     background-color: #710707;
 }
@@ -415,18 +418,24 @@ Welcome section */
 }
 
 .explore-img {
-    max-width: 720px;
-    max-height: 715px;
+    width: 64%;
+    height: 100%;
     position: absolute;
     bottom: 0;
     left: 0;
     z-index: 2;
+    display: block;
+    object-fit: cover;
+    object-position: left;
 }
 
 .explore-img-wrapper {
-    width: 720px;
-    height: 715px;
+    max-width: 720px;
+    width: 100%;
+    max-height: 700px;
+    height: 100%;
     position: relative;
+    margin-top: 0.9em;
 }
 
 .explore-text-container {
@@ -436,14 +445,20 @@ Welcome section */
 .explore-dark-pic {
     position: absolute;
     left: 0;
-    bottom: 0
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
 }
 
 .explore-slider {
     position: absolute;
     bottom: 0;
-    left: 420px;
+    top: 0;
+    left: 62%;
     z-index: 4;
+    height:auto;
 }
 
 /* end of explore sec
@@ -492,9 +507,8 @@ start of video sec*/
 }
 
 .video-p-wrapper {
-    width: 720px;
-    position: absolute;
-    left: 720px
+    
+    margin-left: 110px;
 }
 
 .video-player-container {
@@ -623,7 +637,8 @@ art gallery */
 
 .art-h2-box {
     height: 290px;
-    width: 1440px;
+    max-width: 1440px;
+    width: 100%;
     margin: 0 auto 0;
     padding-top: 75px;
 }
@@ -880,7 +895,7 @@ art gallery */
     display: flex;
     justify-content: center;
     align-items: center;
-    bottom: 105px;
+    bottom: -4.5em;
     right: 0;
 }
 
@@ -903,13 +918,15 @@ art gallery */
 /* start of contacts */
 
 .contacts {
-    width: 1440px;
-    height: 813px;
+    max-width: 1440px;
+    width: 100%;
+    max-height: 813px;
+    height: auto;
     margin: 75px auto;
 }
 
 .contacts-h2-box {
-    height: 193px;
+    margin-bottom: 5.2em;
     position: relative;
 }
 
@@ -921,7 +938,7 @@ art gallery */
 .contacts-h2::after {
     content: "";
     position: absolute;
-    bottom: 75px;
+    bottom: -0.35em;
     left: 0;
     right: 0;
     height: 3px;
@@ -929,9 +946,21 @@ art gallery */
 }
 
 .contacts-wrapper {
-    height: 620px;
+    max-height: 620px;
     display: flex;
     justify-content: space-between;
+}
+
+.contacts-img-box {
+    max-width: 960px;
+    width: 100%;
+    max-height: 620px;
+    height: 100%;
+}
+
+.contacts-img {
+    height: auto;
+    width: 100%
 }
 
 .contacts-h4 {
@@ -971,7 +1000,8 @@ a:hover {
 }
 
 .footer-container {
-    width: 1440px;
+    max-width: 1440px;
+    width: 100%;
     margin: 0 auto;
     height: 265px;
     display: flex;
@@ -1455,6 +1485,7 @@ body {
         max-width: 720px;
         width: 100%;
         max-height: 715px;
+        height: 715px;
         position: relative;
     }
 
@@ -1505,6 +1536,11 @@ body {
 
     .explore-h2 {
         margin-bottom: 1.65em;
+    }
+
+    .explore-h2::after {
+        left: 0;
+        right: 0;
     }
 
     .explore-p {
@@ -1700,37 +1736,6 @@ body {
         margin-bottom: 55px;
     }
 
-    .ticket-type-button {
-        display: block;
-        position: relative;
-        padding-left: 40px;
-        margin-bottom: 3px;
-        cursor: pointer;
-        font-family: "Roboto";
-        font-weight: 300;
-        font-size: 22px;
-        line-height: 100%;
-        letter-spacing: 0%;
-        color: #000000;
-    }
-
-    .ticket-type-button input {
-        position: absolute;
-        opacity: 0;
-        cursor: pointer;
-    }
-
-    .checkmark {
-        position: absolute;
-        top: 1px;
-        left: -1px;
-        height: 19px;
-        width: 19px;
-        background-color: #ffffff;
-        border-radius: 50%;
-        border: 3px solid black;
-    }
-
     .ticket-type-button:hover input~.checkmark {
         background-color: #ccc;
     }
@@ -1788,24 +1793,9 @@ body {
 
     .amount-buttons-box {
         border: 4px solid #000000;
-        position: relative;
         max-width: 175px;
         width: 100%;
-        display: flex;
-        justify-content: space-around;
         margin-bottom: 1.5em;
-    }
-
-    .amount-minus {
-        border: none;
-        background-color: transparent;
-        font-size: 35px;
-        padding: 0;
-        font-family: "Roboto", sans-serif;
-        color: #000000;
-        display: inline-block;
-        font-weight: 400;
-        text-align: center;
     }
 
     .amount-plus {
@@ -1819,28 +1809,9 @@ body {
         border: none;
     }
 
-    .number {
-        all: unset;
-        font-family: "Roboto", sans-serif;
-        color: #000000;
-        font-size: 22px;
-        border: none;
-        text-align: center;
-        padding-left: 10px;
-    }
 
     .amount-text {
         margin-bottom: 0.5em;
-    }
-
-    .amount-minus,
-    .amount-plus {
-        width: 30px;
-        height: 40%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        cursor: pointer;
     }
 
     .amount-h4-total {
@@ -1857,9 +1828,101 @@ body {
         right: 1em;
     }
 
-    .parallax {
+    /* contacts */
+
+    .contacts {
+        max-width: 984px;
         width: 100%;
-        height: 400px;
+        max-height: 813px;
+        height: auto;
+        margin: 60px auto;
+    }
+
+    .contacts-img-box {
+        max-width: 694px;
+        width: 100%;
+        max-height: 454px;
+        height: 100%;
+    }
+
+    .contacts-h4 {
+        font-size: 24px;
+        margin-top: 1px;
+        line-height: 115%;
+        margin-bottom: 1.48em;
+    }
+
+    .contacts-h2-box {
+        margin-bottom: 4.2em;
+        position: relative;
+    }
+
+    .contacts-p {
+        font-size: 20px;
+        line-height: 100%;
+        margin-bottom: 5px;
+        margin-top: 1em;
+    }
+
+    .contacts-wrapper {
+        max-height: 620px;
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+    /* footer */
+
+    .footer-container {
+        max-width: 984px;
+        width: 100%;
+        margin: 0 auto;
+        height: 250px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .footer-logo {
+        width: 199px;
+        height: 33px;
+        margin-top: 3.2em;
+    }
+
+    .footer-logo-nav-box {
+        max-width: 542px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .footer-nav-list {
+        display: grid;
+        grid-template-columns: repeat(2, auto);
+        gap: 25px 12vw;
+        letter-spacing: 2px;
+        padding-top: 3.1em;
+        padding-left: 0.5em;
+        margin: 0;
+        max-width: 313px;
+        width: 100%;
+    }
+
+    .footer-nav-container {
+        height: 128px;
+        max-width: 313px;
+        width: 100%;
+    }
+
+    .footer-container2 {
+        max-width: 984px;
+        width: 100%;
+        height: 125px;
+    }
+
+    .social-container {
+        bottom: 2.5em;
     }
 
 }

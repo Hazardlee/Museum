@@ -24,4 +24,14 @@ const nextSlide = () => {
         } activeSlide(index)
 }
 
-arrow_right.addEventListener('click', nextSlide)
+
+const prevSlide = () => {
+        if (index == 0) {
+                index = slides.length - 1
+        } else {
+                index--
+        } activeSlide(index)
+}
+
+arrow_right.addEventListener('click', nextSlide);
+arrow_left.addEventListener('click', prevSlide)

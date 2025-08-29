@@ -114,6 +114,7 @@ Welcome section */
     display: flex;
     align-items: flex-start;
     margin-left: auto;
+    position: relative;
 }
 
 .welcome-slide {
@@ -126,12 +127,22 @@ Welcome section */
     display: block;
 }
 
+.welcome-img-wrapper::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 30%;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    background: linear-gradient(to left, transparent, rgba(0, 0, 0))
+}
+
 .welcome-img {
     width: auto;
     height: auto;
     max-height: 100%;
 }
-
 
 .welcome-text-wrapper {
     width: 598px;
@@ -141,6 +152,7 @@ Welcome section */
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    z-index: 8
 }
 
 .h1-text {
@@ -1146,7 +1158,7 @@ html {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 1440px;
+    max-width: 1440px;
     height: 125px;
     margin: 0 auto;
     position: relative;

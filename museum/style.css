@@ -229,18 +229,20 @@ Welcome section */
     height: 16px;
     width: 16px;
     transition: 0.3s;
+    cursor: pointer;
 }
 
 .carousel-block:hover {
     filter: brightness(0) saturate(100%) invert(58%) sepia(8%) saturate(1450%) hue-rotate(356deg) brightness(92%) contrast(90%);
 }
 
-.gold-b {
-    background-color: #D2B183;
-}
-
 .white-b {
     background-color: #FFFFFF;
+}
+
+.white-b.active {
+    background-color: #D2B183;
+    filter: none;
 }
 
 .arrows-container {

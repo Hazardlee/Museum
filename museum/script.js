@@ -7,6 +7,7 @@ document.querySelector('.burger').addEventListener('click', function () {
 const arrow_left = document.querySelector('.arrow-left.arrow')
 const arrow_right = document.querySelector('.arrow-right.arrow')
 const slides = document.querySelectorAll('.welcome-slide')
+const blocks = document.querySelectorAll('.carousel-block')
 
 let index = 0
 
@@ -16,12 +17,19 @@ const activeSlide = (index) => {
         } slides[index].classList.add('active')
 }
 
+const activeBlock = (index) => {
+        for (let block of blocks) {
+                block.classList.remove('active')
+        } blocks[index].classList.add('active')
+}
+
 const nextSlide = () => {
         if (index == slides.length - 1) {
                 index = 0
         } else {
                 index++
         } activeSlide(index)
+        activeBlock(index)
 }
 
 
@@ -30,7 +38,8 @@ const prevSlide = () => {
                 index = slides.length - 1
         } else {
                 index--
-        } activeSlide(index)
+        } activeSlide(index);
+        activeBlock(index)
 }
 
 arrow_right.addEventListener('click', nextSlide);

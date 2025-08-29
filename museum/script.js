@@ -42,5 +42,15 @@ const prevSlide = () => {
         activeBlock(index)
 }
 
+blocks.forEach((item, indexBlock) => {
+        item.addEventListener('click', () => {
+                index = indexBlock
+                activeSlide(index)
+                activeBlock(index)
+        })
+})
+
+
+
 arrow_right.addEventListener('click', nextSlide);
 arrow_left.addEventListener('click', prevSlide)

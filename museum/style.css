@@ -116,6 +116,16 @@ Welcome section */
     margin-left: auto;
 }
 
+.welcome-slide {
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+.welcome-slide.active {
+    display: block;
+}
+
 .welcome-img {
     width: auto;
     height: auto;

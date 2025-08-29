@@ -8,6 +8,7 @@ const arrow_left = document.querySelector('.arrow-left.arrow')
 const arrow_right = document.querySelector('.arrow-right.arrow')
 const slides = document.querySelectorAll('.welcome-slide')
 const blocks = document.querySelectorAll('.carousel-block')
+const digits = document.querySelector('.slider-digits')
 
 let index = 0
 
@@ -30,6 +31,7 @@ const nextSlide = () => {
                 index++
         } activeSlide(index)
         activeBlock(index)
+        digits.textContent = `0${index+1} | 05`
 }
 
 
@@ -40,6 +42,7 @@ const prevSlide = () => {
                 index--
         } activeSlide(index);
         activeBlock(index)
+        digits.textContent = `0${index+1} | 05`
 }
 
 blocks.forEach((item, indexBlock) => {
@@ -47,10 +50,9 @@ blocks.forEach((item, indexBlock) => {
                 index = indexBlock
                 activeSlide(index)
                 activeBlock(index)
+                digits.textContent = `0${index+1} | 05`
         })
 })
 
-
-
 arrow_right.addEventListener('click', nextSlide);
-arrow_left.addEventListener('click', prevSlide)
+arrow_left.addEventListener('click', prevSlide);

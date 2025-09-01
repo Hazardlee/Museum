@@ -56,3 +56,69 @@ blocks.forEach((item, indexBlock) => {
 
 arrow_right.addEventListener('click', nextSlide);
 arrow_left.addEventListener('click', prevSlide);
+
+
+const welcomeSec = document.querySelector('.welcome-img-wrapper')
+
+let startX = 0;
+let endX = 0;
+
+welcomeSec.addEventListener('touchstart', e => {
+  startX = e.touches[0].clientX;
+});
+
+welcomeSec.addEventListener('touchend', e => {
+  endX = e.changedTouches[0].clientX;
+  handleSwipe();
+});
+
+function handleSwipe() {
+  let diffX = endX - startX;
+  if (Math.abs(diffX) > 20) {
+    if (diffX > 0) {
+      prevSlide();
+    } else {
+      nextSlide();
+    }
+  }
+}
+
+let isDragging = false;
+let dragStartX = 0;
+let dragEndX = 0;
+
+welcomeSec.addEventListener('mousedown', e => {
+  if (e.target.closest('.welcome-img-wrapper')) {
+    e.preventDefault();
+    document.body.style.userSelect = 'none';
+    isDragging = true;
+    dragStartX = e.clientX;
+  }
+});
+
+welcomeSec.addEventListener('mouseup', e => {
+  if (!isDragging) return;
+  document.body.style.userSelect = '';
+  isDragging = false;
+  dragEndX = e.clientX;
+  handleDrag();
+});
+
+welcomeSec.addEventListener('mouseleave', e => {
+  if (isDragging) {
+    isDragging = false;
+    document.body.style.userSelect = '';
+  }
+});
+
+function handleDrag() {
+  const diffX = dragEndX - dragStartX;
+
+  if (Math.abs(diffX) > 50) {
+    if (diffX > 0) {
+      prevSlide();
+    } else {
+      nextSlide();
+    }
+  }
+}
